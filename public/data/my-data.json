@@ -1,0 +1,81 @@
+{
+  "profile": {
+    "name": "Keven Fernandes",
+    "image": "/my-photo.jped",
+    "mainSkills": ["React", "Next.js", "Typescript", "Tailwind"],
+    "role": "Desenvolvedor Frontend Junior"
+  },
+  "about": {
+    "description": "Olá, sou um desenvolvedor frontend e atualmente estou focando meus estudos e projetos práticos no ecossistema React, buscando minha primeira oportunidade na área de desenvolvimento web. Tenho desenvolvido interfaces modernas e responsivas, sempre aplicando boas práticas de código e componentização.",
+    "skills": [
+      "React.js",
+      "Typescript",
+      "Next.js",
+      "Tailwind",
+      "Git",
+      "Github",
+      "Nest.js",
+      "Express",
+      "Node",
+      "DrizzleORM",
+      "Prisma"
+    ],
+    "educations": [
+      {
+        "institution": "Centro Universitário do Distrito Federal",
+        "type": "Faculdade",
+        "name": "Análise e Desenvolvimento de Sistemas",
+        "data": "2022 - 2024"
+      },
+      {
+        "institution": "Udemy",
+        "type": "Curso",
+        "name": "Web Frontend Fundamentos",
+        "data": "2023"
+      },
+      {
+        "institution": "Udemy",
+        "type": "Curso",
+        "name": "Curso de React.js e Next.js",
+        "data": "2024"
+      }
+    ]
+  },
+
+  "experiencies": [
+    {
+      "company": "Chaveamento Online",
+      "path_img": "/logo.png",
+      "position": "Freelance como desenvolvedor",
+      "responsibility": [
+        "Aliquam erat volutpat. Fusce ut metus lorem. Quisque laoreet sagittis neque.",
+        "Vel elementum. Fusce lectus libero, gravida id erat ac, finibus pulvinar nisl.",
+        "Gravida id erat ac, finibus pulvinar nisl. Vel elementum. Fusce lectus libero."
+      ],
+      "skills": ["Next.js", "Typescript", "React", "Tailwind", "Prisma"],
+      "perioed": "Fev 2026",
+      "type": "Remoto"
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "e-commerce simples",
+      "description": " Nullam et auctor lacus, at commodo ligula. Vivamus pellentesque sed nulla at vehicula. Cras venenatis a ligula in finibus.",
+      "tools": ["typescript", "next.js", "tailwind"],
+      "link": "https://www.google.com/"
+    },
+    {
+      "name": "tourism space",
+      "description": "Suspendisse molestie sodales orci non pellentesque. Praesent fermentum commodo odio, et ultrices odio scelerisque et. Donec ut consequat est.",
+      "tools": ["typescript", "next.js", "tailwind"],
+      "link": "https://www.google.com/"
+    },
+    {
+      "name": "blog",
+      "description": "Nullam vitae faucibus arcu. Sed nisl augue, lobortis vitae vestibulum sit amet, cursus at massa.",
+      "tools": ["typescript", "next.js", "tailwind"],
+      "link": "https://www.google.com/"
+    }
+  ]
+}
